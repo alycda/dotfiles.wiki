@@ -1,0 +1,1 @@
+https://clean.email/automate-email-tasks/how-to-auto-delete-emails-in-gmail
